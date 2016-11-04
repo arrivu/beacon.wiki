@@ -29,6 +29,8 @@ to
 Port 2222
 ```
 
+Restart ssh service : sudo service ssh restart
+
 Note: While Applying iptables Don't forget to Open the port 2222 , If not we will loose the connection, And can't access, But can retrive using Dashboard from Cloud Hosting
 
 ```
